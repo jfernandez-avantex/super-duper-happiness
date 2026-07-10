@@ -1,0 +1,11 @@
+crm-avantex/
+   ├── crm-avantex-integrated.html (renombra a index.html)
+   ├── package.json
+   ├── netlify.toml
+   └── netlify/
+       └── functions/
+           ├── auth.js
+           ├── callback.js
+           ├── read-sheets.js
+           ├── write-sheets.js
+           └── sync-calendar.js
